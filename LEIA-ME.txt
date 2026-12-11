@@ -1,0 +1,48 @@
+PACOTE 01 — FUNDAÇÃO DO FRONTEND
+Projeto: Loja de Informática
+Versão do pacote: 1.0.0
+
+ESCOPO
+- Base React + Vite + TypeScript.
+- Tema dark neutro e provisório, sem identidade visual final.
+- Scripts dev, build, lint e typecheck.
+- Montador inicial seguro, com prévia, validação de caminhos e proteção contra sobrescrita.
+
+COMO INSTALAR
+1. Extraia a pasta "pacote-01-fundacao" diretamente dentro da pasta raiz "loja-informatica".
+2. No VS Code, abra o terminal com a pasta "loja-informatica" como diretório atual.
+3. Execute: node pacote-01-fundacao/instalar-montador.mjs
+4. Execute: node montar-projeto.mjs
+5. Leia a prévia. Confirme com "s" somente se os destinos estiverem corretos.
+6. Execute: npm install
+7. Valide, um comando por vez:
+   npm run lint
+   npm run typecheck
+   npm run build
+   npm run dev
+8. Abra o endereço local exibido pelo Vite (normalmente http://localhost:5173).
+
+REQUISITO DE NODE.JS
+Vite 8 exige Node.js 20.19+ ou 22.12+. O instalador e o montador verificam essa condição antes de aplicar os arquivos.
+
+SEGURANÇA DO MONTADOR
+- Não sobrescreve arquivos existentes.
+- Se houver conflito, interrompe antes de copiar qualquer arquivo.
+- Bloqueia caminhos absolutos e tentativas de sair da pasta do projeto.
+- Oferece prévia com --dry-run.
+- Não instala dependências automaticamente; a instalação fica explícita no passo npm install.
+
+ROLLBACK
+Se o pacote tiver sido aplicado e você ainda não fez alterações manuais, feche o servidor e remova apenas os arquivos que este pacote criou na raiz (package.json, index.html, vite.config.ts, eslint.config.js, tsconfig*.json e a pasta src). Não remova arquivos que já existiam antes, node_modules ou outros dados sem conferir.
+
+CRITÉRIOS DE ACEITE
+- npm run lint termina sem erros.
+- npm run typecheck termina sem erros.
+- npm run build termina sem erros.
+- npm run dev inicia a aplicação e mostra a tela provisória "Fundação do projeto".
+
+FORA DO ESCOPO DESTE PACOTE
+- GitHub, .gitignore e README (Fase 2).
+- Supabase, tabelas, autenticação e Storage (Fases 3 e 4).
+- Catálogo, produtos e páginas comerciais (Fases 5 a 7).
+- Painel administrativo, identidade visual final e deploy.

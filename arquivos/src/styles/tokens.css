@@ -1,0 +1,16 @@
+:root {
+  color-scheme: dark;
+
+  /* Tokens provisórios: a identidade visual será definida na fase específica. */
+  --color-background: #111318;
+  --color-surface: #1a1d24;
+  --color-surface-raised: #222630;
+  --color-border: #343a46;
+  --color-text: #f2f4f8;
+  --color-text-muted: #a5adba;
+  --color-accent: #8ca7c7;
+  --color-success: #85c6a2;
+
+  --radius-card: 16px;
+  --content-width: 720px;
+}

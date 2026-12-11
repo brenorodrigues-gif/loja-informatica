@@ -1,0 +1,21 @@
+{
+  "id": "pacote-01-fundacao",
+  "name": "Pacote 01 — Fundação do frontend",
+  "version": "1.0.0",
+  "description": "Base inicial React + Vite + TypeScript, lint, typecheck e tema dark provisório.",
+  "files": [
+    { "source": "arquivos/package.json", "target": "package.json" },
+    { "source": "arquivos/index.html", "target": "index.html" },
+    { "source": "arquivos/vite.config.ts", "target": "vite.config.ts" },
+    { "source": "arquivos/eslint.config.js", "target": "eslint.config.js" },
+    { "source": "arquivos/tsconfig.json", "target": "tsconfig.json" },
+    { "source": "arquivos/tsconfig.app.json", "target": "tsconfig.app.json" },
+    { "source": "arquivos/tsconfig.node.json", "target": "tsconfig.node.json" },
+    { "source": "arquivos/src/vite-env.d.ts", "target": "src/vite-env.d.ts" },
+    { "source": "arquivos/src/main.tsx", "target": "src/main.tsx" },
+    { "source": "arquivos/src/App.tsx", "target": "src/App.tsx" },
+    { "source": "arquivos/src/styles/tokens.css", "target": "src/styles/tokens.css" },
+    { "source": "arquivos/src/styles/global.css", "target": "src/styles/global.css" },
+    { "source": "arquivos/src/styles/app.css", "target": "src/styles/app.css" }
+  ]
+}
